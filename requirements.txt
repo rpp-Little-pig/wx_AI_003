@@ -1,5 +1,12 @@
+# 桌面版 UI
+PySide6>=6.7
+
+# 旧版 Web UI（Flask 控制台）
 flask
 flask-cors
+werkzeug
+
+# 核心功能依赖
 sqlalchemy~=2.0.37
 comtypes
 Pillow
@@ -8,7 +15,6 @@ pyperclip
 pywin32
 openai==1.84.0
 pyautogui
-werkzeug
 psutil
 filelock
 requests
